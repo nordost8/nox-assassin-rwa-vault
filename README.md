@@ -22,9 +22,11 @@ These are the **live addresses used in the demo video**.
 - **Silver**: `0x0776B63C6D3ED084937F37ce051982Ba7ea1196f` → `0x2c4D441f8616073dfE111e56313016aB5A74d91D`
 - **Rare Earth**: `0x1e8f9C07bE22CE9C0723ba2f7bFa1aBe0DbB923E` → `0x589D860F91F65D6Ac6504253b5d128C9cAf94d60`
 
-## 🚀 LIVE DEMO
+## Demo
 
-Try it here: **https://noxassassin.web3islands.com/**
+The hosted demo used for judging (`noxassassin.web3islands.com`) is offline.
+The contracts above are still deployed on Arbitrum Sepolia; run the app
+locally with the steps in [Setup](#setup).
 
 ## What it does
 
